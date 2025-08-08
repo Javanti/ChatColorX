@@ -1,0 +1,85 @@
+# все настройки itemStack инвентаря
+# id:
+#   material: red_wool
+#   display-name: шерсть
+#   lore:      <-(или) -> lore: [ шерсть, мягкая ]
+#     - шерсть
+#     - мягкая
+#   slot: 12
+#   texture: irieiidkfujrdo4 (только если material = player_head)
+#   model-data: 2
+#   hilde-flags:      # можно взять отсюда -
+#     - hide_enchants
+#   enchantments:     # можно взять отсюда
+#     durability: 3   # тип: уровень
+#
+#
+
+
+messages:
+  write-colors:
+    - "введи /chatColor [....], [....]"
+
+# настройки меню
+gui:
+  name: "Выбор цвета чата"
+  size: 54
+
+
+  # функциональные кнопки
+  functional-buttons:
+
+    # сброс цвета
+    reset-button:
+      material: red_wool
+      display-name: "&4Сбросить цвет"
+      lore: [ "" ]
+      slot: 43
+
+    # текущий цвет
+    current-color-button:
+      material: paper
+      display-name: "{state}"
+      lore: [ "" ]
+      slot: 4
+
+    # настройка кастомного цвета
+    custom-color:
+      material: red_wool
+      display-name: "§cR§6A§eI§aN§bB§9O§dWИндивидуальный"
+      lore: [ "" ]
+      slot: 36
+
+
+  # кнопки цветовых настроек (можно создавать столько сколько нужно секций)
+  color-buttons:
+    red:
+      material: red_wool
+      display-name: "&4Красный"
+      lore: [ "" ]
+      slot: 9
+
+
+      # настройки данных цвета
+      color: "&4"
+      # права
+      permission: "red.color"
+      # сообщение о недостатке прав
+      permission-message: "у вас нет прав"
+      # список цветов который данный цвет заменит иначе, будет смешиваться
+      replace: [ "green" ]
+
+    green:
+      material: green_wool
+      display-name: '&2Зеленый'
+      lore: [ "" ]
+      slot: 10
+
+
+      color: "%2"
+      permission: "green.color"
+      permission-message: "у вас нет прав"
+      replace: [ "red" ]
+
+    # можно создавать еще
+

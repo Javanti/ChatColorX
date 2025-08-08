@@ -1,0 +1,10 @@
+name: ChatColorX
+version: '1.0-SNAPSHOT'
+main: com.github.javanti.chatColorX.ChatColorX
+api-version: '1.21'
+commands:
+  chatcolor:
+    permission: chat.color.command
+permissions:
+  chat.color.command:
+    default: false
